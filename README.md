@@ -275,4 +275,4 @@ Results on my own labelled test conversations (labels written by hand, not by AI
 
 ## Author
 
-Built by **YOUR NAME** · [GitHub](https://github.com/Aayu325) 
+Built by **AAYUSH GOYAL** · [GitHub](https://github.com/Aayu325) 
