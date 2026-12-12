@@ -2,7 +2,7 @@
 
 An AI sales assistant that replies to customer enquiries in **Hinglish** within seconds, collects order details, scores the lead, and calls the owner only when a human is actually needed. It runs on Telegram and is built for small Indian sellers who lose customers because they reply late.
 
-> **Demo:** _add your demo video link here_ · **Live dashboard:** _add your dashboard URL here_
+> **Try it live:** Telegram bot [@aayush_lead_agent_bot](https://t.me/aayush_lead_agent_bot) · **Dashboard:** [lead-agent-v92c.onrender.com](https://lead-agent-v92c.onrender.com/) (login needs an API key, so it is not publicly viewable) · **Demo video:** _add link here_
 
 ---
 
@@ -15,7 +15,16 @@ A small seller gets enquiries all day ("rate kya hai?", "500 piece chahiye"). Th
 - decides how serious the lead is (hot / warm / cold),
 - stops and asks the owner before talking about discounts, refunds, or very large orders.
 
-It is a small-scale take on products like [Krid.ai](https://krid.ai).
+## Try it live
+
+1. Open [@aayush_lead_agent_bot](https://t.me/aayush_lead_agent_bot) on Telegram and press **Start**.
+2. Chat like a real customer, for example:
+   - `bhai tshirt ka rate kya hai?`
+   - `delivery kitne din mein hogi?`
+   - `500 chahiye, Delhi mein, kal tak`
+   - `20% discount do` (this triggers the owner-approval flow)
+
+> The API runs on a free hosting tier that sleeps when idle, so the **first reply can take 1-2 minutes**. Conversations are stored for demo and debugging, so please do not share personal information.
 
 ## Why it is T-shirt specific and in Hinglish (on purpose)
 
