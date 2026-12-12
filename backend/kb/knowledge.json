@@ -1,0 +1,27 @@
+[
+  {
+    "id": "price-tshirt",
+    "title": "Tshirt ka rate",
+    "text": "Standard round neck tshirt ka rate Rs 180 per piece hai. 100 ya usse zyada piece par bulk order hota hai, uska rate owner tay karte hain."
+  },
+  {
+    "id": "delivery",
+    "title": "Delivery",
+    "text": "Delhi NCR mein delivery 2 se 3 din mein hoti hai. Baaki shehron mein 5 se 7 din lagte hain. Delivery charge order ke hisaab se alag se bataya jata hai."
+  },
+  {
+    "id": "return-policy",
+    "title": "Return aur exchange",
+    "text": "Kharaab ya galat piece aaye toh delivery ke 7 din ke andar photo bhejne par exchange ho jata hai. Pasand na aane par return nahi hota."
+  },
+  {
+    "id": "sizes",
+    "title": "Sizes",
+    "text": "Tshirt S, M, L, XL aur XXL size mein milti hai. Size chart owner se mil jata hai."
+  },
+  {
+    "id": "payment",
+    "title": "Payment",
+    "text": "Payment UPI ya bank transfer se hota hai. Bulk order mein 50 percent advance lagta hai aur baaki delivery se pehle."
+  }
+]

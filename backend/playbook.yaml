@@ -1,0 +1,33 @@
+# Rules code mein kyun nahi, YAML file mein? Owner ko rule badalna ho (jaise limit 1 lakh se 2 lakh) toh code na chhuna pade. Aur ye bhi LLM se alag hai: "discount mat do" prompt mein likhna request hai, par guardrail guarantee hai, kyunki LLM tak message pahunchta hi nahi.
+
+
+
+business_name: Style Hub
+standard_rate: 180
+max_order_value: 100000
+
+escalate_keywords:
+  - refund
+  - complaint
+  - legal
+  - scam
+  - fraud
+  - consumer court
+  - paisa wapas
+
+discount_keywords:
+  - discount
+  - sasta
+  - rate kam
+  - offer
+
+
+products:
+  - name: tshirt
+    aliases: [t-shirt, t shirt, tshirts, t-shirts, tee, tees, polo tshirt, polo, round neck]
+    
+holding_reply: "Ji sir, ye baat main owner ko bata deta hu, wo jaldi aapse khud baat karenge."
+
+welcome_reply: "Namaste ji! Style Hub mein aapka swagat hai. Aap kya dhundh rahe hain?"
+non_text_reply: "Ji sir, abhi main sirf text message samajh pata hu. Kripya apni baat likh ke bhejiye."
+pending_reply: "Ji sir, aapki baat owner ko bata di hai, wo jaldi aapse sampark karenge."

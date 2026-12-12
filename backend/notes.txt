@@ -1,0 +1,9 @@
+EXAMPLE JSON FORMAT THAT COMES FROM TELEGRAM
+{
+  "update_id": 123,
+  "message": {
+    "chat": {"id": 987654321},
+    "from": {"first_name": "Rahul"},
+    "text": "500 chahiye"
+  }
+}
