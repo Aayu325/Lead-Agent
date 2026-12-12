@@ -25,6 +25,12 @@ load_dotenv()
 
 PLAYBOOK = load_playbook()
 
+DASHBOARD_ORIGINS = [
+    o.strip().rstrip("/")
+    for o in os.getenv("DASHBOARD_ORIGINS", "http://localhost:5173").split(",")
+    if o.strip()
+]
+
 OWNER_CHAT_ID = os.getenv("OWNER_CHAT_ID")
 TELEGRAM_WEBHOOK_SECRET = os.getenv("TELEGRAM_WEBHOOK_SECRET")
 
@@ -52,7 +58,7 @@ app.include_router(dashboard_router)     #Iska matlab hai: dashboard_router ke a
 
 app.add_middleware(
     CORSMiddleware,                           #CORS = Cross-Origin Resource Sharing ,
-    allow_origins=["http://localhost:5173"],           # iss orgin se request allow karo
+    allow_origins=DASHBOARD_ORIGINS,           # .env/Render se aaye origins allow karo
     allow_methods=["GET"],                                 # get request hi allow karo
     allow_headers=["*"],                                 # koi bhi header allow karo
 )
