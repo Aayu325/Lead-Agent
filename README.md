@@ -2,7 +2,7 @@
 
 An AI sales assistant that replies to customer enquiries in **Hinglish** within seconds, collects order details, scores the lead, and calls the owner only when a human is actually needed. It runs on Telegram and is built for small Indian sellers who lose customers because they reply late.
 
-> **Try it live:** Telegram bot [@aayush_lead_agent_bot](https://t.me/aayush_lead_agent_bot) · **Dashboard:** [lead-agent-v92c.onrender.com](https://lead-agent-v92c.onrender.com/) (login needs an API key, so it is not publicly viewable) · 
+> **Try it live:** Telegram bot [@aayush_lead_agent_bot](https://t.me/aayush_lead_agent_bot) · **Dashboard:** [lead-agent-v92c.onrender.com](https://lead-agent-v92c.onrender.com/) **Dashboard API Key:** [24y892h32r724gti4tg74rhi32urh318oru32hr23urh38]· 
 ---
 
 ## Why this project exists
